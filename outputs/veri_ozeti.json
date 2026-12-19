@@ -1,0 +1,24 @@
+{
+  "ham_film_sayisi": 4803,
+  "temiz_film_sayisi": 3652,
+  "elenen_film_sayisi": 1151,
+  "min_oy_sayisi_filtresi": 50,
+  "yil_araligi": [
+    1916,
+    2016
+  ],
+  "ortalama_puan": 6.31,
+  "ortalama_sure_dk": 109.6,
+  "en_cok_gecen_10_tur": {
+    "Drama": 1660,
+    "Comedy": 1310,
+    "Thriller": 1092,
+    "Action": 975,
+    "Adventure": 697,
+    "Romance": 642,
+    "Crime": 604,
+    "Science Fiction": 464,
+    "Horror": 430,
+    "Family": 417
+  }
+}
