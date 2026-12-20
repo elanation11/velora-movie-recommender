@@ -1,0 +1,138 @@
+{
+  "olusturma_zamani": "2026-12-20T16:56:31",
+  "film_sayisi": 3652,
+  "tfidf_kelime_sayisi": 10616,
+  "oneri_adedi": 8,
+  "senaryo_metrikleri": [
+    {
+      "senaryo": "Mutlu-Komedi-90dk",
+      "oneri_sayisi": 8,
+      "sure_kriteri_uyum_orani": 1.0,
+      "puan_kriteri_uyum_orani": 1.0,
+      "tur_uyum_orani": 1.0,
+      "ortalama_benzerlik": 0.179,
+      "ortalama_uyum_skoru": 91.4,
+      "ortalama_puan": 5.72,
+      "ortalama_sure_dk": 86.0,
+      "uretim_suresi_ms": 10.1
+    },
+    {
+      "senaryo": "Duygusal-Romantik/Dram-120dk",
+      "oneri_sayisi": 8,
+      "sure_kriteri_uyum_orani": 1.0,
+      "puan_kriteri_uyum_orani": 1.0,
+      "tur_uyum_orani": 1.0,
+      "ortalama_benzerlik": 0.353,
+      "ortalama_uyum_skoru": 88.5,
+      "ortalama_puan": 6.67,
+      "ortalama_sure_dk": 107.5,
+      "uretim_suresi_ms": 19.7
+    },
+    {
+      "senaryo": "Heyecanlı-BilimKurgu-7+",
+      "oneri_sayisi": 8,
+      "sure_kriteri_uyum_orani": null,
+      "puan_kriteri_uyum_orani": 1.0,
+      "tur_uyum_orani": 1.0,
+      "ortalama_benzerlik": 0.223,
+      "ortalama_uyum_skoru": 85.4,
+      "ortalama_puan": 7.41,
+      "ortalama_sure_dk": 123.1,
+      "uretim_suresi_ms": 11.0
+    },
+    {
+      "senaryo": "Rahat-Animasyon/Komedi",
+      "oneri_sayisi": 8,
+      "sure_kriteri_uyum_orani": null,
+      "puan_kriteri_uyum_orani": 1.0,
+      "tur_uyum_orani": 1.0,
+      "ortalama_benzerlik": 0.344,
+      "ortalama_uyum_skoru": 81.4,
+      "ortalama_puan": 6.61,
+      "ortalama_sure_dk": 89.0,
+      "uretim_suresi_ms": 21.8
+    },
+    {
+      "senaryo": "Kararsız-Fark etmez-8+",
+      "oneri_sayisi": 8,
+      "sure_kriteri_uyum_orani": null,
+      "puan_kriteri_uyum_orani": 1.0,
+      "tur_uyum_orani": null,
+      "ortalama_benzerlik": 0.0,
+      "ortalama_uyum_skoru": 28.1,
+      "ortalama_puan": 8.24,
+      "ortalama_sure_dk": 142.9,
+      "uretim_suresi_ms": 8.6
+    }
+  ],
+  "testler": [
+    {
+      "test": "İzlenen filmler tekrar önerilmiyor",
+      "gecti": true,
+      "aciklama": "8 film izlendi işaretlendi, yeni listede kesişim yok mu kontrol edildi"
+    },
+    {
+      "test": "Beğenilmeyen film önerilmiyor",
+      "gecti": true,
+      "aciklama": "İlk öneri 'beğenmedim' yapıldı"
+    },
+    {
+      "test": "Süre sınırına uyuluyor",
+      "gecti": true,
+      "aciklama": "Tüm önerilerin süresi <= 90 dk"
+    },
+    {
+      "test": "Minimum puana uyuluyor",
+      "gecti": true,
+      "aciklama": "Tüm önerilerin puanı >= 7"
+    },
+    {
+      "test": "Öneri listesinde tekrar yok",
+      "gecti": true,
+      "aciklama": "film_id değerleri benzersiz"
+    },
+    {
+      "test": "Sonuç yoksa boş tablo döner (çökmez)",
+      "gecti": true,
+      "aciklama": "Süre sınırı 10 dk olan imkânsız kriter denendi"
+    },
+    {
+      "test": "Eksik özet/anahtar kelimede hata yok",
+      "gecti": true,
+      "aciklama": "20 filmin özeti ve anahtar kelimesi boşaltıldı"
+    },
+    {
+      "test": "Favoriye ekleme (tekrar yok)",
+      "gecti": true,
+      "aciklama": "Aynı film iki kez eklendi, listede 1 kez var"
+    },
+    {
+      "test": "Favoriden çıkarma",
+      "gecti": true,
+      "aciklama": "Film listeden çıkarıldı"
+    },
+    {
+      "test": "İzlendi işaretlenince 'daha sonra' listesinden çıkar",
+      "gecti": true,
+      "aciklama": "Film 5: daha sonra -> izlendi"
+    },
+    {
+      "test": "İzlendi işareti geri alınabilir",
+      "gecti": true,
+      "aciklama": "Film 5 izlenenlerden çıkarıldı"
+    },
+    {
+      "test": "Listeler JSON olarak dışa/içe aktarılabiliyor",
+      "gecti": true,
+      "aciklama": "Dışa aktar -> içe aktar"
+    },
+    {
+      "test": "Bozuk JSON dosyası uygulamayı çökertmiyor",
+      "gecti": true,
+      "aciklama": "Geçersiz metin okundu"
+    }
+  ],
+  "gecen_test_sayisi": 13,
+  "toplam_test_sayisi": 13,
+  "not": "Gerçek kullanıcı beğeni verisi yok; Precision@K/Recall@K hesaplanmadı. Metrikler senaryo tabanlı tutarlılık ölçümleridir."
+}

@@ -1,0 +1,6 @@
+senaryo,oneri_sayisi,sure_kriteri_uyum_orani,puan_kriteri_uyum_orani,tur_uyum_orani,ortalama_benzerlik,ortalama_uyum_skoru,ortalama_puan,ortalama_sure_dk,uretim_suresi_ms
+Mutlu-Komedi-90dk,8,1.0,1.0,1.0,0.179,91.4,5.72,86.0,10.1
+Duygusal-Romantik/Dram-120dk,8,1.0,1.0,1.0,0.353,88.5,6.67,107.5,19.7
+Heyecanlı-BilimKurgu-7+,8,,1.0,1.0,0.223,85.4,7.41,123.1,11.0
+Rahat-Animasyon/Komedi,8,,1.0,1.0,0.344,81.4,6.61,89.0,21.8
+Kararsız-Fark etmez-8+,8,,1.0,,0.0,28.1,8.24,142.9,8.6
