@@ -39,7 +39,7 @@ VARSAYILAN_RENK = ("#6D28D9", "#1E1B4B")
 # ---------- Yardımcı fonksiyonlar ----------
 def html_sikistir(metin):
     """Satır başı boşluklarını siler (Markdown HTML'i kod bloğu sanmasın diye)."""
-    return "".join(satir.strip() for satir in metin.splitlines())
+    return " ".join(satir.strip() for satir in metin.splitlines())
 
 
 def tur_metni(turler):
